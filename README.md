@@ -2,13 +2,19 @@
 
 A comprehensive text analysis and security platform built with Java and Spring Boot, featuring advanced emoji detection, money symbol extraction, and parallel processing capabilities.
 
+## Open the showcase or run the Java app
+
+- [Public Bookish case study](https://github.com/Kvnbbg/kvnbbg/blob/main/showcases/bookish/README.md): source links and browser availability.
+- For Java, use the Maven instructions below. The Vercel instructions in this README run the separate Express app, not Spring Boot.
+- Oracle JDBC support is present in the Maven build. No public Oracle Cloud URL is listed here until it can be verified.
+
 ## 🚀 Features
 
 - **🔍 Advanced Text Analysis**: Emoji detection and tagging with parallel processing support
 - **💰 Money Symbol Extraction**: Automatic calculation of monetary values from text
 - **🛡️ Security Features**: Spring Security with password encoding
 - **🗄️ Database Integration**: Oracle and H2 database support with HikariCP connection pooling
-- **✅ Comprehensive Testing**: 39 unit tests with 100% pass rate
+- **Testing**: Maven tests for Java; a separate Node test command for Express. Check the CI job and commit before citing a result.
 - **🐳 Docker Support**: Multi-stage containerized deployment ready
 - **🌐 Web Interface**: Modern Bootstrap-based UI with responsive design
 - **📊 Health Monitoring**: Actuator endpoints for application monitoring
@@ -27,7 +33,7 @@ A comprehensive text analysis and security platform built with Java and Spring B
 - **Maven** - Build and dependency management
 
 ### Database
-- **Oracle Database** - Production database
+- **Oracle Database** - Supported database integration; deployment is tracked separately
 - **H2 Database** - Development and testing
 - **HikariCP** - High-performance connection pool
 
