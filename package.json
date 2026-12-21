@@ -13,8 +13,8 @@
     "postinstall": "npm install express uid2 express-session body-parser dotenv formidable passport passport-local http-proxy-middleware debug nodemon mysql2"
   },
   "dependencies": {
-    "body-parser": "^1.20.4",
-    "brace-expansion": "4.0.1",
+    "body-parser": "^1.20.9",
+    "brace-expansion": "5.1.4",
     "debug": "^4.4.3",
     "dotenv": "^16.6.1",
     "express": "^5.2.1",
