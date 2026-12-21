@@ -21,7 +21,7 @@
     "express-session": "^1.19.0",
     "formidable": "^3.5.4",
     "http-proxy-middleware": "^3.0.5",
-    "mysql2": "^3.20.0",
+    "mysql2": "^3.25.0",
     "nodemon": "^3.1.14",
     "passport": "^0.7.0",
     "passport-github2": "^0.1.12",
